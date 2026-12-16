@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+:root { --mahogany:#372a13; --brown:#e4c79b; --mahogany:#372a13; --cream:#fffaf1; }
+body { margin:0; font: 16px/1.65 system-ui,sans-serif; color:var(--navy); background:var(--cream); }
+header, main, footer { padding: 24px; }
+header { background:var(--mahogany); color:#ffffff; display:flex; gap:20px; justify-content:space-between; 
+flex-wrap:wrap; }
+nav { display:flex; gap:16px; flex-wrap:wrap; }
+nav a { color:#ffffff; }
+a, button { cursor:pointer; }
+.cta, button { display:inline-block; padding:10px 16px; border:0; border-radius:8px; 
+background:var(--mahogany); color:white; font:inherit; text-decoration:none; }
+.cta:hover, button:hover { background:#104631; }
+:focus-visible { outline:3px solid #dc841d; outline-offset:3px; }
+.hero { background:var(--brown); padding:32px; border-radius:16px; }
+h1 { font-size:clamp(2rem,5vw,3rem); line-height:1.15; }
+section { margin-bottom:32px; }
+.card { background:white; border:1px solid #c9d9d4; border-radius:12px; padding:16px; }
+.catalog { display:flex; gap:16px; }
+.card { flex:1; }
+footer { background:var(--navy); color:white; }
+main { max-width:1100px; margin:auto; }
+.catalog { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
+img { max-width:100%; height:auto; display:block; }
+@media (min-width:720px) {
+  .catalog { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+label { display:block; font-weight:600; }
+input, select { font:inherit; padding:9px; border:1px solid #617c77; border-radius:6px; max
+width:100%; }
+.controls { display:flex; gap:16px; flex-wrap:wrap; align-items:end; }
+[hidden] { display:none !important; }
+/* M06: keranjang dan formulir */
+form { display: grid; gap: 10px; max-width: 420px; }
+#keranjang { background: white; padding: 20px; border-radius: 12px; }
+#cart { padding-left: 20px; }
+#cart li { margin-bottom: 14px; }
+.cart-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.cart-actions button { padding: 6px 12px; }
+button:disabled { opacity: .65; cursor: not-allowed; }
+/* M07: akses keyboard */
+.skip {
+  position: absolute;
+  left: 10px;
+  top: -120px;
+  background: white;
+  color: var(--navy);
+  padding: 12px;
+  z-index: 10;
+}
+.skip:focus { top: 10px; }
