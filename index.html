@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NusaKarya | Katalog UMKM</title>
+   <meta name="description"
+        content="Jelajahi katalog simulasi kerajinan dan dekorasi lokal NusaKarya.">
+</head>
+<script 
+src="javascript/app.js" defer></script>
+<body>
+ <!-- M07: akses langsung ke konten -->
+  <a class="skip" href="#utama">Lewati ke konten</a>
+<header>
+  <strong>Namomi Nyuppp</strong>
+  <nav aria-label="Navigasi utama">
+    <a href="#katalog">Katalog</a>
+    <a href="#keranjang">Keranjang</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+<main id="utama"> 
+  <section class="hero">
+    <h1>Produk lokal, Rasa Istimewah.</h1>
+    <p>Temukan Minuman dan Dessert Manis di Namomi Nyuppp.</p>
+    <a class="cta" href="#katalog">Lihat katalog</a>
+  </section>
+   <!-- M04: manfaat produk -->
+    <section>
+      <h2>Kenapa melihat katalog kami?</h2>
+      <ul class="benefits">
+        <li>Varian lengkap: Pilihan minuman segar creamy dan puding menis yang pas dinikmati kapan saja.</li>
+        <li>Dibuat dari bahan Pilihan: Memudahkan  kamu memilih varian manis atau segar sesaui selera.</li>
+        <li>Pesan praktis dalam satu klik: Lihat daftar menu, Cek harga, dan Langsung pilih favoritmu tanpa ribet.</li>
+      </ul>
+    </section>
+  <section id="katalog">
+    <h2>Katalog produk</h2>
+     <div class="controls">
+      <div><label for="search">Cari produk</label>
+        <input id="search" type="search"></div>
+      <div><label for="category">Kategori</label>
+        <select id="category">
+          <option value="all">Semua</option>
+          <option>Minuman</option><option>Dessert</option>
+        </select>
+      </div>
+      <button type="button" id="reset">Reset filter</button>
+    </div>
+    <p id="result" aria-live="polite"></p>
+    <div class="catalog">
+      <article class="card" data-id="p1"
+ data-category="Minuman" data-price="13000">
+        <img src="img/CINCAU.jpeg" alt=""width="320" height="200">
+        <h3>RASA CINCAU </h3>
+        <p>Minuman · Rp13.000</p>
+        <button type="button" class="add">Tambah ke keranjang</button>
+        <p>Minuman dingin perpaduan Jelly Cincau Mint dan Kuah Krimer Gula Aren.</p>
+      </article>
+      <article class="card" data-id="p2"
+ data-category="Minuman" data-price="13000">
+        <img src="img/MATCHA.jpeg" alt=""width="320" height="200">
+        <h3>RASA MATCHA </h3>
+        <p>Minuman · Rp13.000</p>
+        <button type="button" class="add">Tambah ke keranjang</button>
+        <p>Minuman dingin perpaduan Jelly Matcha dengan Kuah Krimer dan Sedikit tumpahan Gula Aren.</p>
+      </article>
+      <article class="card" data-id="p3"
+ data-category="Minuman" data-price="13000">
+        <img src="img/TARO.jpeg" alt=""width="320" height="200"s>
+        <h3>RASA TARO</h3>
+        <p>Minuman · Rp13.000</p>
+        <button type="button" class="add">Tambah ke keranjang</button>
+        <p>Minuman dingin perpaduan Jelly Taro degnan Kuah Krimer dan Oreo Crumble.</p>
+      </article>
+      <article class="card" data-id="p4"
+ data-category="Dessert" data-price="7000">
+        <img src="img/PUDING COKLAT.jpeg" alt=""width="320" height="200">
+        <h3>PUDING COKLAT </h3>
+        <p>Dessert · Rp7.000</p>
+        <button type="button" class="add">Tambah ke keranjang</button>
+        <p>Puding Coklat lapis Vanilla dengan taburan Choco Chips renyah di atasnya.</p>
+      </article>
+      <article class="card" data-id="p5"
+ data-category="Dessert" data-price="9000">
+        <img src="img/PUDING BUAH.jpeg" alt=""width="320" height="200">
+        <h3>PUDING BUAH </h3>
+        <p>Dessert · Rp9.000</p>
+        <button type="button" class="add">Tambah ke keranjang</button>
+        <p>Puding Aneka Buah Stroberi, Kiwi, Jeruk, Anggur, Leci, serta taburan Biji Selasih dan dilapisi Jelly Vanilla.</p>
+      </article>
+    </div>
+  </section>
+   <!-- M06: keranjang dan checkout lokal -->
+    <section id="keranjang" aria-labelledby="cart-title">
+      <h2 id="cart-title">Keranjang (<span id="units">0</span> unit)</h2>
+      <p id="empty">Keranjang masih kosong.</p>
+      <ul id="cart"></ul>
+      <p>Total: <strong id="total" aria-live="polite">Rp0</strong></p>
+      <form id="checkout">
+        <label for="name">Nama Pemesan</label>
+         <input id="name" required maxlength="80" autocomplete="off">
+        <label for="email">Email Pemesan</label>
+        <input id="email" type="email" required autocomplete="off">
+        <button id="order" type="submit" disabled>Simulasikan pesanan</button>
+      </form>
+      <p id="message" role="status"></p>
+      <p>Gunakan data fiktif. Tidak ada pembayaran atau pengiriman data.</p>
+  <section id="kontak">
+    <h2>Kontak dan cara pesan</h2>
+    <p>Website latihan. Hubungi pengelola bisnis melalui kanal resmi yang ditetapkan.</p>
+  </section>
+</main>
+<footer>Namomi Nyuppp · Proyek simulasi UAS mahasiswa</footer>
+</body>
+</html>
+<link rel="stylesheet" href="style.css">
